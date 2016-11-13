@@ -20,8 +20,8 @@ Das Ziel ist es ein Programm zu schreiben, welches eine möglichst schnelle Rout
 
 #### Geplant:
 
-![alt text](M226a_0.svg)
+![alt text](https://raw.githubusercontent.com/florian-plattner/M226a/master/M226a_0.svg)
 
 #### Implementation:
 
-![alt text](M226a_1.svg)
+![alt text](https://raw.githubusercontent.com/florian-plattner/M226a/master/M226a_0.svg)
